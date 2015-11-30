@@ -2,6 +2,8 @@
 
 Mamy daną grę Backgammon w odmianie Portes (bez rzutów dublujących).
 
+![](https://raw.githubusercontent.com/wiki/Larhard/backgammon/screenshot.png)
+
 #Idea
 
 Wykorzystując algorytm MinMax przetestujemy kilka taktyk gry:
