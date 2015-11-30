@@ -40,7 +40,7 @@ oraz ich połączenia.
 
 ###Legenda:
 
-d - doors
-k - killer
-p - push\_forward
-r - random
+	d - doors
+	k - killer
+	p - push_forward
+	r - random
