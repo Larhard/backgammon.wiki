@@ -2,7 +2,7 @@ PANDOCOPTS = -V geometry:margin=1in
 
 all: doc.pdf
 
-doc.pdf: Home.md Moduły.md
+doc.pdf: Home.md Moduły.md Przykłady.md
 	pandoc $(PANDOCOPTS) -o $@ $^
 
 clean:
