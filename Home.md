@@ -8,14 +8,14 @@ Mamy daną grę Backgammon w odmianie Portes (bez rzutów dublujących).
 
 Wykorzystując algorytm MinMax przetestujemy kilka taktyk gry:
 
-	- doors - staramy się nie pozostawiać pionków samotnych tak, żeby nie dało
-		się ich zbić
+- doors - staramy się nie pozostawiać pionków samotnych tak, żeby nie dało
+się ich zbić
 
-	- killer - staramy się zbijać pionki przeciwnika
+- killer - staramy się zbijać pionki przeciwnika
 
-	- push\_forward - staramy się iść naprzód
+- push\_forward - staramy się iść naprzód
 
-	- random - losujemy ruch
+- random - losujemy ruch
 
 oraz ich połączenia.
 
