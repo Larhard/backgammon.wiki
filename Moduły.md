@@ -1,8 +1,10 @@
-#backgammon.py
+#Moduły
+
+##backgammon.py
 
 Główny plik uruchomieniowy. Obsługuje GUI, jak i system do testów.
 
-#backgammon.bots.\*
+##backgammon.bots.\*
 
 Przykładowe boty grające w Backgammona:
 
@@ -18,6 +20,6 @@ Przykładowe boty grające w Backgammona:
 - backgammon.bots.random\_tactic - przed grą losuje podzbiór z powyższych
 	taktyk i się go trzyma
 
-#run\_forever.sh, interpret.py
+##run\_forever.sh, interpret.py
 
 Programy pomocnicze do automatyzacji rozgrywek
