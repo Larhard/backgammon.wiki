@@ -2,7 +2,7 @@
 
 Mamy daną grę Backgammon w odmianie Portes (bez rzutów dublujących).
 
-![](screenshot.png)
+![](https://raw.githubusercontent.com/wiki/Larhard/backgammon/screenshot.png)
 
 #Idea
 
