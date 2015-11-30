@@ -37,6 +37,24 @@ wygrany\\przegrany | k | r | d | p | kr | dk | kp | dr | pr | dp | kpr | dpr | d
 **dkp** | 0.5 | 0.8158 | 0.5862 | 0.5862 | 0.5294 | 0.5789 | 0.3529 | 0.625 | 0.5909 | 0.4828 | 0.7143 | 0.6667 | 0.5833 | 0.5 | 0.5571
 **dkpr** | 0.5758 | 0.5778 | 0.4952 | 0.6957 | 0.5676 | 0.4675 | 0.5211 | 0.5059 | 0.4545 | 0.4146 | 0.5676 | 0.4545 | 0.5534 | 0.4429 | 0.5
 
+taktyka | średnia liczba wygranych
+--------|-------------------------
+ k      | 0.4764
+ r      | 0.4151
+ d      | 0.5258
+ p      | 0.3769
+ kr     | 0.3415
+ dk     | 0.5663
+ kp     | 0.4918
+ dr     | 0.5283
+ pr     | 0.5188
+ dp     | 0.6309
+ kpr    | 0.4044
+ dpr    | 0.6045
+ dkr    | 0.5217
+ dkp    | 0.578
+ dkpr   | 0.5196
+
 
 ###Legenda:
 
@@ -44,3 +62,7 @@ wygrany\\przegrany | k | r | d | p | kr | dk | kp | dr | pr | dp | kpr | dpr | d
 	k - killer
 	p - push_forward
 	r - random
+
+#Wnioski
+
+Tak więc jeśli zabijać to nie losowo.
